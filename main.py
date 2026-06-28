@@ -14,6 +14,7 @@ from views.dashboard_principal import dashboard_principal
 from views.equipos import equipos_view
 from views.fichas_tecnicas import fichas_tecnicas_view
 from views.fichas_tecnicas import fichas_tecnicas_view
+from views.usuarios import usuarios_view
 def main(page: ft.Page):
 
     page.title = "SAMCRIT - Sonora"
@@ -136,10 +137,9 @@ def main(page: ft.Page):
         elif ruta == "/usuarios":
 
             page.add(
-                ft.Text(
-                    "Usuarios",
-                    size=30,
-                    weight=ft.FontWeight.BOLD
+                usuarios_view(
+                    page,
+                    navegar_a
                 )
             )
 
