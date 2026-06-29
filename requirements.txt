@@ -1,0 +1,12 @@
+# --- Framework Principal ---
+flet>=0.85.1
+
+
+# --- Conector de Base de Datos MySQL / MariaDB ---
+mysql-connector-python>=8.0.33
+
+# --- Servidor y Manejo Web (Requerido por Flet en modo Web/FastAPI) ---
+fastapi>=0.100.0
+uvicorn>=0.22.0
+
+openpyxl
